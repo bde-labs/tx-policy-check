@@ -1,0 +1,62 @@
+{
+  "core-v29": {
+    "min_relay_sat_kvb": 1000,
+    "incremental_sat_kvb": 1000,
+    "dust_sat_kvb": 3000,
+    "op_return": {"max_bytes": 83, "max_outputs": 1, "shared_budget": false},
+    "max_weight": 400000,
+    "min_non_witness_size": 65,
+    "versions": [1, 2, 3],
+    "max_scriptsig": 1650,
+    "max_dust_outputs": 1,
+    "truc_vsize": 10000,
+    "truc_child_vsize": 1000,
+    "max_replacement_candidates": 100,
+    "bytes_per_sigop": 20,
+    "sources": {
+      "min_relay_sat_kvb": "src/policy/policy.h DEFAULT_MIN_RELAY_TX_FEE, tag v29.0",
+      "incremental_sat_kvb": "src/policy/policy.h DEFAULT_INCREMENTAL_RELAY_FEE, tag v29.0",
+      "dust_sat_kvb": "src/policy/policy.h DUST_RELAY_TX_FEE, tag v29.0",
+      "op_return": "src/policy/policy.h MAX_OP_RETURN_RELAY and src/policy/policy.cpp IsStandardTx, tag v29.0",
+      "max_weight": "src/policy/policy.h MAX_STANDARD_TX_WEIGHT, tag v29.0",
+      "min_non_witness_size": "src/policy/policy.h MIN_STANDARD_TX_NONWITNESS_SIZE, tag v29.0",
+      "versions": "src/policy/policy.h TX_MIN_STANDARD_VERSION and TX_MAX_STANDARD_VERSION, tag v29.0",
+      "max_scriptsig": "src/policy/policy.h MAX_STANDARD_SCRIPTSIG_SIZE, tag v29.0",
+      "max_dust_outputs": "src/policy/policy.h MAX_DUST_OUTPUTS_PER_TX and src/policy/ephemeral_policy.cpp, tag v29.0",
+      "truc_vsize": "src/policy/truc_policy.h TRUC_MAX_VSIZE, tag v29.0",
+      "truc_child_vsize": "src/policy/truc_policy.h TRUC_CHILD_MAX_VSIZE, tag v29.0",
+      "max_replacement_candidates": "src/policy/rbf.h MAX_REPLACEMENT_CANDIDATES, tag v29.0",
+      "bytes_per_sigop": "src/policy/policy.h DEFAULT_BYTES_PER_SIGOP, tag v29.0"
+    }
+  },
+  "core-v31": {
+    "min_relay_sat_kvb": 100,
+    "incremental_sat_kvb": 100,
+    "dust_sat_kvb": 3000,
+    "op_return": {"max_bytes": 100000, "max_outputs": null, "shared_budget": true},
+    "max_weight": 400000,
+    "min_non_witness_size": 65,
+    "versions": [1, 2, 3],
+    "max_scriptsig": 1650,
+    "max_dust_outputs": 1,
+    "truc_vsize": 10000,
+    "truc_child_vsize": 1000,
+    "max_replacement_candidates": 100,
+    "bytes_per_sigop": 20,
+    "sources": {
+      "min_relay_sat_kvb": "src/policy/policy.h DEFAULT_MIN_RELAY_TX_FEE, tag v31.0 (same at v32.1)",
+      "incremental_sat_kvb": "src/policy/policy.h DEFAULT_INCREMENTAL_RELAY_FEE, tag v31.0 (same at v32.1)",
+      "dust_sat_kvb": "src/policy/policy.h DUST_RELAY_TX_FEE, tag v31.0 (same at v32.1)",
+      "op_return": "src/policy/policy.h MAX_OP_RETURN_RELAY (400000 / 4) and src/policy/policy.cpp IsStandardTx, tag v31.0",
+      "max_weight": "src/policy/policy.h MAX_STANDARD_TX_WEIGHT, tag v31.0",
+      "min_non_witness_size": "src/policy/policy.h MIN_STANDARD_TX_NONWITNESS_SIZE, tag v31.0",
+      "versions": "src/policy/policy.h TX_MIN_STANDARD_VERSION and TX_MAX_STANDARD_VERSION, tag v31.0",
+      "max_scriptsig": "src/policy/policy.h MAX_STANDARD_SCRIPTSIG_SIZE, tag v31.0",
+      "max_dust_outputs": "src/policy/policy.h MAX_DUST_OUTPUTS_PER_TX and src/policy/ephemeral_policy.cpp, tag v31.0",
+      "truc_vsize": "src/policy/truc_policy.h TRUC_MAX_VSIZE, tag v31.0",
+      "truc_child_vsize": "src/policy/truc_policy.h TRUC_CHILD_MAX_VSIZE, tag v31.0",
+      "max_replacement_candidates": "src/policy/rbf.h MAX_REPLACEMENT_CANDIDATES, tag v31.0",
+      "bytes_per_sigop": "src/policy/policy.h DEFAULT_BYTES_PER_SIGOP, tag v31.0"
+    }
+  }
+}
